@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Store Locator</title>
+  <link rel="stylesheet" href="store.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+            <div class="child first">
+                <i class="fa-solid fa-bars" onclick="openSidebar()"></i>
+            </div>
+            <div class="child second">
+                <img src="	https://meridianicecreams.com/wp-content/uploads/2024/09/Meredian-Logo-white-01.svg" alt="">
+            </div>
+            <div class="child third">
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-solid fa-envelope"></i>
+            </div>
+    </nav>
+    <div id="overlay" onclick="closeSidebar()"></div>
+
+<section class="store-section">
+  <h2>Find Your <span>Nearest store</span> of us</h2>
+
+  <!-- MAP -->
+  <div class="map">
+    <iframe 
+    src="https://www.google.com/maps?q=Pune,Maharashtra&output=embed"
+    width="100%" 
+    height="350" 
+    style="border:0;" 
+    loading="lazy">
+  </iframe>
+  </div>
+
+  <h3>Our Franchise Stores</h3>
+
+  <!-- CARDS -->
+  <div class="cards">
+
+    <div class="card">
+      <span class="tag pink">PUNE</span>
+      <p>Shop No.1, Pune Camp Area,<br>Maharashtra</p>
+      <p class="time">Mon-Fri: 10am - 10pm</p>
+      <a href="#">View Location →</a>
+    </div>
+
+    <div class="card">
+      <span class="tag purple">NASHIK</span>
+      <p>College Road, Nashik,<br>Maharashtra</p>
+      <p class="time">Mon-Sun: 10am - 11pm</p>
+      <a href="#">View Location →</a>
+    </div>
+
+    <div class="card">
+      <span class="tag blue">MUMBAI</span>
+      <p>Andheri West,<br>Mumbai</p>
+      <p class="time">Mon-Sun: 9am - 12am</p>
+      <a href="#">View Location →</a>
+    </div>
+
+    <div class="card">
+      <span class="tag green">KOLHAPUR</span>
+      <p>Main Market Road,<br>Kolhapur</p>
+      <p class="time">Mon-Fri: 11am - 10pm</p>
+      <a href="#">View Location →</a>
+    </div>
+
+    <div class="card">
+      <span class="tag orange">SATARA</span>
+      <p>Bus Stand Area,<br>Satara</p>
+      <p class="time">Mon-Sun: 10am - 10pm</p>
+      <a href="#">View Location →</a>
+    </div>
+
+    <div class="card">
+      <span class="tag red">AURANGABAD</span>
+      <p>CIDCO Area,<br>Aurangabad</p>
+      <p class="time">Mon-Sun: 10am - 11pm</p>
+      <a href="#">View Location →</a>
+    </div>
+
+  </div>
+
+</section>
+<div id="footer"></div>
+
+<script>
+     fetch("footer.html")
+              .then(response => response.text())
+              .then(data => {
+                document.getElementById("footer").innerHTML = data;
+              });
+</script>
+
+</body>
+</html>

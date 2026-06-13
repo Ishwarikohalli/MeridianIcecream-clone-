@@ -1,0 +1,166 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+
+
+.navbar {
+  height: 100px;
+  width: 100%;
+  background-color: #E00B2E;
+  display: flex;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+  left: 0;   /* ADD THIS */
+  z-index: 1000;
+}
+
+.navbar .child{
+    height: 100px;
+    width: 200px;
+    /* background-color: yellow; */
+    display: flex;
+    align-items: center;
+}
+.navbar .first{
+    justify-content: center;
+}
+.navbar .first i{
+    /* align-items: center; */
+    color: white;
+    font-size: 30px;
+    margin-left: 40px;
+}
+.navbar .second img{
+ height: 80px;
+}
+
+.navbar .third i{
+    font-size: 30px;
+    color: white;
+    /* padding-left: 30px; */
+    padding: 5px;
+    margin-left: 20px;
+    background-color: crimson;
+    border-radius: 50%;
+}
+
+.navbar .third i:hover{
+    transform: scale(0.8);
+    color: gainsboro;
+    transition: 0.5s;
+}
+
+
+/* HEADER */
+.topbar {
+  background: #e30613;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  font-weight: bold;
+}
+
+/* HERO */
+.hero {
+  background: #d8c1a3;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 80px;
+}
+
+.hero-text h2 {
+  font-size: 20px;
+  color: #333;
+}
+
+.hero-text h1 {
+  font-size: 36px;
+  margin: 10px 0;
+}
+
+.hero-text p {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.hero-text button {
+  padding: 8px 16px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.hero-img img {
+  height: 300px;
+}
+
+/* FLAVOURS */
+.flavours {
+  text-align: center;
+  padding: 40px;
+}
+
+.flavours h2 {
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+
+.flavours p {
+  font-size: 12px;
+  margin-bottom: 25px;
+  color: gray;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  max-width: 800px;
+  margin: auto;
+}
+
+/* CARD */
+.card {
+  background: #f6dada;
+  padding: 10px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.card h4 {
+  margin: 8px 0 5px;
+  color: #c40018;
+  font-size: 14px;
+}
+
+.card p {
+  font-size: 11px;
+  color: #555;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

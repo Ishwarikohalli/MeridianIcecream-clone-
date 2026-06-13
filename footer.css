@@ -1,0 +1,67 @@
+
+.footer{
+    min-height: 400px;
+    width: 100%;
+    background-color: #E00B2E;
+}
+.footer .curv{
+    height: 100px;
+    width: 100%;
+    background-color: white;
+    border-radius: 0 0 50% 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.footer .curv .cards{
+    min-height: 200px;
+    width: 300px;
+    /* background-color: aquamarine; */
+    margin-top: 450px;
+    text-align: center;
+    line-height: 30px;
+    text-align: start;
+    color: white;
+    margin-left: 50px;
+}
+.footer .curv .cards img{
+    height: 100px;
+    margin-top: 30px;
+    margin-left: 40px;
+}
+.footer .curv .cards h2{
+    margin-bottom: 20px;
+}
+.footer .curv .cards .icons{
+    margin-top: 10px;
+    font-size: 23px;
+    background-color: white;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    color: black;
+   
+}
+.footer .curv .cards .icons i{
+    margin-top: 14px;
+    margin-left: 15px;
+
+}
+.footer .curv .cards .twoicons
+{
+    margin-top: 10px;
+    font-size: 23px;
+    background-color: white;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    color: black;
+    margin-left: 60px;
+    margin-top: -50px;
+
+}
+.footer .curv .cards .twoicons i{
+    margin-top: 14px;
+    margin-left: 15px;
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Patient Dashboard</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="sidebar">
+      <h2>Dashboard</h2>
+    </div>
+
+    <div class="main">
+
+      <div class="profile-card">
+        <img id="patientImage" width="100">
+        <h2 id="patientName"></h2>
+        <p id="gender"></p>
+        <p id="dob"></p>
+      </div>
+
+      <div class="chart-container">
+        <canvas id="bpChart"></canvas>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

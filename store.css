@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+
+.navbar {
+  height: 100px;
+  width: 100%;
+  background-color: #E00B2E;
+  display: flex;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+  left: 0;   /* ADD THIS */
+  z-index: 1000;
+}
+
+.navbar .child{
+    height: 100px;
+    width: 200px;
+    /* background-color: yellow; */
+    display: flex;
+    align-items: center;
+}
+.navbar .first{
+    justify-content: center;
+}
+.navbar .first i{
+    /* align-items: center; */
+    color: white;
+    font-size: 30px;
+    margin-left: 40px;
+}
+.navbar .second img{
+ height: 80px;
+}
+
+.navbar .third i{
+    font-size: 30px;
+    color: white;
+    /* padding-left: 30px; */
+    padding: 5px;
+    margin-left: 20px;
+    background-color: crimson;
+    border-radius: 50%;
+}
+
+.navbar .third i:hover{
+    transform: scale(0.8);
+    color: gainsboro;
+    transition: 0.5s;
+}
+
+
+/* SECTION */
+.store-section {
+  width: 80%;
+  margin: auto;
+  text-align: center;
+  padding: 140px 0 40px; /* TOP SPACE added */
+}
+
+/* HEADINGS */
+.store-section h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.store-section h2 span {
+  font-weight: bold;
+}
+
+.store-section h3 {
+  margin: 30px 0 20px;
+}
+
+/* MAP */
+.map {
+  width: 60%;
+  margin: auto;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* CARDS GRID */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: left;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* TAG */
+.tag {
+  display: inline-block;
+  padding: 5px 10px;
+  color: white;
+  font-size: 12px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+/* TAG COLORS */
+.pink { background: #ff6b81; }
+.purple { background: #a55eea; }
+.blue { background: #45aaf2; }
+.green { background: #20bf6b; }
+.orange { background: #fa8231; }
+.red { background: #eb3b5a; }
+
+/* TEXT */
+.card p {
+  margin: 5px 0;
+  color: #555;
+}
+
+.time {
+  font-size: 14px;
+  color: #888;
+}
+
+/* LINK */
+.card a {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  color: red;
+  font-size: 14px;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .map {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
